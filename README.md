@@ -222,16 +222,8 @@ Os testes verificam os parâmetros aceitos, a exportação CSV, os arquivos da i
 
 Este projeto executa localmente com um servidor Node.js. **GitHub Pages não executa `server.mjs`**; publicar apenas a pasta `public/` não disponibiliza a integração com o backend. Uma publicação online requer hospedagem do servidor Node e uma API acessível nesse ambiente.
 
-## Contexto acadêmico e referências
-
-Projeto de **Banco de Dados 2 — ESEG**, relacionado à avaliação P2 e ao painel de gestão da escala médica.
-
-- Guia de estudo **Guia_P2_Banco_de_Dados_R1_a_R6.pdf**, fornecido com o projeto.
-- Código da pasta `P2BD2`: `PainelController`, `PainelService`, `PainelRepository`, DTOs e consultas SQLite.
-- Material da avaliação do professor **Stelvio Barboza**, referenciado no guia.
 - [Repositório do backend](https://github.com/BruMosteck/projeto-escala-medica-back).
 
-A autoria e a licença dos materiais de origem devem ser preservadas. Este repositório não atribui uma licença aos arquivos fornecidos pelo professor.
 
 ---
 
