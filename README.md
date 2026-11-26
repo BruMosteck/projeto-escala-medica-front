@@ -53,8 +53,6 @@ O frontend foi criado com base no código Java da pasta do projeto, nos DTOs de 
 - Layout adaptado a computadores e celulares, navegação por teclado e indicação do relatório ativo.
 - Servidor local sem dependências externas de execução, com proxy para a API.
 
-> O painel usa os dados retornados pelo backend. Não há dados simulados nem conexão direta do navegador com o arquivo SQLite.
-
 <a id="executar"></a>
 
 ## 🚀 Como executar
