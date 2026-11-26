@@ -35,8 +35,6 @@ O frontend foi criado com base no código Java da pasta do projeto, nos DTOs de 
 | **[projeto-escala-medica-front](https://github.com/BruMosteck/projeto-escala-medica-front)** | Interface, filtros, visualização dos relatórios e exportação CSV |
 | **[projeto-escala-medica-back](https://github.com/BruMosteck/projeto-escala-medica-back)** | API REST, consultas JPQL, regras de negócio e acesso ao SQLite |
 
-> A integração foi implementada para a API Java da pasta P2 fornecida com o projeto. O repositório do backend é o repositório relacionado do grupo; confira se sua cópia contém essa versão da API antes de executar o painel.
-
 ## 👨‍💻 Equipe de desenvolvimento
 
 - **Bruno Simcka Mosteck** — [GitHub](https://github.com/BruMosteck)
@@ -44,8 +42,6 @@ O frontend foi criado com base no código Java da pasta do projeto, nos DTOs de 
 - **Henrique Pinheiro Lima** — [GitHub](https://github.com/PinheiroLim)
 
 **Disciplina:** Banco de Dados 2 | **Professor:** Stelvio Barboza
-
-Os nomes e perfis seguem os créditos do repositório do backend. O material de referência do professor está identificado ao final deste documento.
 
 ## O que o painel oferece
 
