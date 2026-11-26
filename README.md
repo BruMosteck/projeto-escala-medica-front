@@ -13,9 +13,11 @@ Painel de gestão desenvolvido a partir das consultas R1–R6 do projeto de Banc
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-[Visão geral](#visão-geral) · [Executar](#como-executar) · [Relatórios](#relatórios-r1r6) · [Arquitetura](#arquitetura) · [Backend](https://github.com/BruMosteck/projeto-escala-medica-back)
+[Visão geral](#visao-geral) · [Executar](#executar) · [Relatórios](#relatorios) · [Arquitetura](#arquitetura) · [Backend](https://github.com/BruMosteck/projeto-escala-medica-back)
 
 </div>
+
+<a id="visao-geral"></a>
 
 ## 📱 Sobre o projeto
 
@@ -56,6 +58,8 @@ Os nomes e perfis seguem os créditos do repositório do backend. O material de 
 - Servidor local sem dependências externas de execução, com proxy para a API.
 
 > O painel usa os dados retornados pelo backend. Não há dados simulados nem conexão direta do navegador com o arquivo SQLite.
+
+<a id="executar"></a>
 
 ## 🚀 Como executar
 
@@ -114,6 +118,8 @@ BACKEND_URL=http://localhost:8081
 
 Reinicie o frontend após alterar o arquivo. Use o endereço da API sem acrescentar `/api/painel`. O `.env` não deve ser enviado ao GitHub.
 
+<a id="relatorios"></a>
+
 ## 📊 Relatórios R1–R6
 
 Todos os caminhos abaixo são relativos a `/api/painel` e usam o método **GET**.
@@ -149,6 +155,8 @@ Os exemplos abaixo vêm do guia e servem como referência para a base original. 
 | R6 | Segunda-feira: 14 médicos, 6 departamentos e 138 h |
 
 Veja os [contratos da API](docs/API.md) para os campos, exemplos de JSON e critérios de ordenação.
+
+<a id="arquitetura"></a>
 
 ## 🏗️ Arquitetura
 

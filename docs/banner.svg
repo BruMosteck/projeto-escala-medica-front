@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Escala Médica — Frontend — Painel de gestão da escala">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102f40"/><stop offset="1" stop-color="#155669"/></linearGradient></defs>
+<rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+<circle cx="1110" cy="60" r="225" fill="#fff" opacity=".025"/><circle cx="1200" cy="320" r="250" fill="#fff" opacity=".025"/>
+<rect x="64" y="54" width="62" height="62" rx="16" fill="#246273"/><path d="M89 67h12v12h12v12h-12v12H89V91H77V79h12z" fill="#80e4d9"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="147" y="91" fill="#a0ddd9" font-size="17" letter-spacing="4">BANCO DE DADOS 2 · ESEG</text>
+<text x="64" y="188" fill="#fff" font-size="58" font-weight="700" letter-spacing="-2">EscalaMed</text>
+<text x="67" y="233" fill="#c4dee6" font-size="23">Frontend · Painel de gestão da escala</text>
+<text x="67" y="303" fill="#8ec1cb" font-size="15" letter-spacing="2">ESPECIALIDADES / COBERTURA / CARGA / PLANTÕES</text>
+<rect x="876" y="104" width="305" height="171" rx="14" fill="#fff" opacity=".08"/><text x="900" y="137" font-size="12" fill="#b5d5df" letter-spacing="2">DA CONSULTA À VISUALIZAÇÃO</text>
+<rect x="900" y="160" width="240" height="12" rx="5" fill="#6ed9cc"/><rect x="900" y="190" width="178" height="12" rx="5" fill="#4ab7ba"/><rect x="900" y="220" width="210" height="12" rx="5" fill="#3994aa"/>
+</g></svg>

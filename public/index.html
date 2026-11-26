@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Painel de gestão da escala médica: especialidades, prédios, cobertura, carga e plantões noturnos.">
+  <title>Escala Médica | Painel de gestão</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+  <aside class="sidebar">
+    <a class="brand" href="#r6"><span class="brand-mark" aria-hidden="true">✚</span><span>EscalaMed<small>PAINEL DE GESTÃO</small></span></a>
+    <p class="nav-label">VISÃO DA ESCALA</p>
+    <nav id="navigation" aria-label="Relatórios"></nav>
+    <div class="sidebar-foot"><span class="tag">BANCO DE DADOS 2</span><p>Da consulta SQL à<br>visão da semana.</p><a href="https://github.com/BruMosteck/projeto-escala-medica-back" target="_blank" rel="noopener noreferrer">Repositório do backend ↗</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span>Hospital <span class="muted">/ Gestão da escala</span></span><span class="status" id="connection" role="status">Aguardando consulta</span></header>
+    <main id="main" tabindex="-1">
+      <div class="eyebrow">PAINEL DA SEMANA <span id="report-code"></span></div>
+      <div class="heading"><div><h1 id="title">Retrato de cada dia</h1><p id="description"></p></div><button id="refresh" class="primary" type="button">Atualizar dados ↻</button></div>
+      <div class="summary" id="summary" aria-label="Indicadores do relatório"></div>
+      <section class="panel">
+        <div class="panel-head"><div><h2>Consulta da escala</h2><p id="note"></p></div><form id="filters" aria-label="Filtros do relatório"></form></div>
+        <div id="feedback" role="status" aria-live="polite"></div>
+        <div id="chart" class="chart" role="img" aria-label="Gráfico do relatório" hidden></div>
+        <div class="table-toolbar"><span id="count">Nenhum resultado carregado</span><button type="button" id="export" disabled>Exportar CSV ↓</button></div>
+        <div class="table-scroll" id="table-wrap" tabindex="0" aria-label="Tabela de resultados"><table><caption class="sr-only" id="caption">Resultado da consulta</caption><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+      </section>
+      <footer><span>Escala Médica · ESEG · Banco de Dados 2</span><span id="updated">Dados consultados na API do projeto</span></footer>
+    </main>
+  </div>
+</body>
+</html>
